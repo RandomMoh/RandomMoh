@@ -11,9 +11,8 @@ I build web and mobile apps, with a focus on performance and straightforward int
 ### Selected projects
 
 - **[BMGenie case study](https://github.com/RandomMoh/bmgenie-case-study)**: My work on a property photo workflow across web, backend and mobile. [Read the case study](https://portfolio-randommohs-projects.vercel.app/case-studies/bmgenie).
-
-- **[FlowState](https://github.com/RandomMoh/FlowState-app)** — A Flutter productivity app with a focus timer, tasks, and session analytics.
-- **[Echoes](https://github.com/RandomMoh/echoes)** — A procedural platformer built with Flutter and Flame.
+- **[FlowState](https://github.com/RandomMoh/FlowState-app)**: A Flutter productivity app with a focus timer, tasks, and session analytics.
+- **[Echoes](https://github.com/RandomMoh/echoes)**: A procedural platformer built with Flutter and Flame.
 
 ### Tools I work with
 
